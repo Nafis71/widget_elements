@@ -65,3 +65,6 @@ flutter {
 }
 
 dependencies {}
+
+tasks.named("preBuild") {
+}
